@@ -1,0 +1,1617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  PLACEHOLDER ITEMS - UPDATE BEFORE GOING LIVE
+  =============================================
+  1. TAGLINE       Search: TAGLINE PLACEHOLDER - replace the hero tagline text
+  2. ABOUT STORY   Search: ABOUT STORY - replace the 3 paragraphs with your own story
+  3. LOGO          Search: nav-logo img - replace ImgBB src if the logo image breaks
+  4. GALLERY       Search: gallery-grid - replace any broken ImgBB photo src URLs
+  5. EMAIL         Search: EMAIL - replace "Email coming soon" with your mailto link
+  6. SOCIAL LINKS  Search: SOCIAL - add Facebook/Instagram links in the footer
+  7. GOOGLE MAPS   Search: GOOGLE MAPS EMBED - replace the placeholder div with
+                   a real iframe from maps.google.com → Share → Embed a map
+-->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ═══ SEO META TAGS ═══ -->
+  <title>New India Gate Spice & Grocery | Indian Groceries, Spices & Vegetables – Randburg</title>
+  <meta name="description" content="New India Gate Spice & Grocery in Ferndale, Randburg. Your go-to destination for authentic Indian groceries, spices, cosmetics, and fresh vegetables. Visit us at Shop No 4, The Club House Centre, 20 Malibongwe Road." />
+  <meta name="keywords" content="Indian grocery Randburg, Indian spices Johannesburg, Indian vegetables Ferndale, Indian store Randburg, new india gate, spice shop Johannesburg" />
+  <meta name="author" content="New India Gate Spice & Grocery" />
+  <link rel="canonical" href="https://rajeshrana-ai.github.io/newindiagatespice" />
+
+  <!-- ═══ OPEN GRAPH ═══ -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="New India Gate Spice & Grocery | Randburg" />
+  <meta property="og:description" content="Authentic Indian groceries, spices, cosmetics & fresh vegetables. Shop No 4, The Club House Centre, 20 Malibongwe Road, Ferndale, Randburg." />
+  <meta property="og:url" content="https://rajeshrana-ai.github.io/newindiagatespice" />
+  <meta property="og:image" content="https://ibb.co/TMZ2tHy1" />
+  <meta property="og:locale" content="en_ZA" />
+
+  <!-- ═══ FAVICON (spice emoji via SVG) ═══ -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌶️</text></svg>" />
+
+  <!-- ═══ GOOGLE FONTS ═══ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Poppins:wght@300;400;500;600&family=Noto+Serif:ital@1&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ═══════════════════════════════════════════════
+       DESIGN TOKENS
+    ═══════════════════════════════════════════════ */
+    :root {
+      --green:        #2D6A4F;
+      --green-dark:   #1B4332;
+      --green-light:  #52B788;
+      --terra:        #C1440E;
+      --terra-light:  #E07040;
+      --cream:        #FAF3E0;
+      --cream-dark:   #F0E6CC;
+      --brown:        #6B3A2A;
+      --text:         #2C1810;
+      --text-muted:   #5A4030;
+      --white:        #FFFFFF;
+
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body:    'Poppins', system-ui, sans-serif;
+
+      --radius:       12px;
+      --radius-sm:    6px;
+      --shadow:       0 4px 24px rgba(44,24,16,.12);
+      --shadow-lg:    0 12px 48px rgba(44,24,16,.18);
+      --transition:   0.3s ease;
+    }
+
+    /* ═══════════════════════════════════════════════
+       RESET & BASE
+    ═══════════════════════════════════════════════ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+    a   { text-decoration: none; color: inherit; }
+    ul  { list-style: none; }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ═══════════════════════════════════════════════
+       DECORATIVE TEXTURE OVERLAY
+    ═══════════════════════════════════════════════ */
+    .tex {
+      position: relative;
+    }
+    .tex::before {
+      content: '';
+      position: absolute; inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ccircle cx='30' cy='30' r='1.2' fill='%232D6A4F' opacity='.07'/%3E%3Ccircle cx='0' cy='0' r='1.2' fill='%232D6A4F' opacity='.07'/%3E%3Ccircle cx='60' cy='0' r='1.2' fill='%232D6A4F' opacity='.07'/%3E%3Ccircle cx='0' cy='60' r='1.2' fill='%232D6A4F' opacity='.07'/%3E%3Ccircle cx='60' cy='60' r='1.2' fill='%232D6A4F' opacity='.07'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 0;
+    }
+    .tex > * { position: relative; z-index: 1; }
+
+    /* ═══════════════════════════════════════════════
+       SECTION TITLE STYLE
+    ═══════════════════════════════════════════════ */
+    .section-label {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--terra);
+      margin-bottom: .5rem;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.9rem, 4vw, 2.8rem);
+      font-weight: 700;
+      color: var(--green-dark);
+      line-height: 1.18;
+      margin-bottom: 1rem;
+    }
+
+    .section-title span { color: var(--terra); }
+
+    .section-intro {
+      max-width: 580px;
+      color: var(--text-muted);
+      font-size: .97rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-intro.center { margin-left: auto; margin-right: auto; text-align: center; }
+
+    /* ═══════════════════════════════════════════════
+       NAVIGATION
+    ═══════════════════════════════════════════════ */
+    #navbar {
+      position: fixed; top: 0; left: 0; right: 0;
+      z-index: 999;
+      background: rgba(250,243,224,.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 2px solid var(--cream-dark);
+      transition: box-shadow var(--transition);
+    }
+    #navbar.scrolled { box-shadow: var(--shadow); }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 1rem;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      text-decoration: none;
+    }
+
+    .nav-logo img {
+      height: 46px;
+      width: 46px;
+      object-fit: contain;
+      border-radius: 50%;
+      border: 2px solid var(--terra);
+    }
+
+    .nav-logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .nav-logo-text strong {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      color: var(--green-dark);
+      font-weight: 700;
+    }
+
+    .nav-logo-text span {
+      font-size: .67rem;
+      font-weight: 500;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--terra);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-size: .88rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      position: relative;
+      padding-bottom: 2px;
+      transition: color var(--transition);
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute; bottom: -2px; left: 0; right: 0;
+      height: 2px;
+      background: var(--terra);
+      transform: scaleX(0);
+      transition: transform var(--transition);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--terra); }
+    .nav-links a:hover::after,
+    .nav-links a.active::after { transform: scaleX(1); }
+
+    .nav-cta {
+      background: var(--terra);
+      color: var(--white) !important;
+      padding: .5rem 1.2rem;
+      border-radius: 50px;
+      font-size: .84rem !important;
+      font-weight: 600 !important;
+      transition: background var(--transition), transform var(--transition) !important;
+    }
+    .nav-cta::after { display: none !important; }
+    .nav-cta:hover { background: var(--brown) !important; transform: translateY(-1px); }
+
+    /* Hamburger */
+    .burger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 6px;
+      border: none;
+      background: none;
+    }
+    .burger span {
+      display: block;
+      width: 24px; height: 2px;
+      background: var(--green-dark);
+      border-radius: 2px;
+      transition: all .3s;
+    }
+    .burger.open span:nth-child(1) { transform: rotate(45deg) translate(5px,5px); }
+    .burger.open span:nth-child(2) { opacity: 0; }
+    .burger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px,-5px); }
+
+    /* Mobile nav */
+    .nav-mobile {
+      display: none;
+      flex-direction: column;
+      gap: 0;
+      background: var(--cream);
+      border-top: 1px solid var(--cream-dark);
+      padding: .5rem 0;
+    }
+    .nav-mobile a {
+      padding: .9rem 1.5rem;
+      font-size: .95rem;
+      font-weight: 500;
+      color: var(--text);
+      border-bottom: 1px solid var(--cream-dark);
+      transition: background var(--transition);
+    }
+    .nav-mobile a:hover { background: var(--cream-dark); color: var(--terra); }
+    .nav-mobile.open { display: flex; }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .burger { display: flex; }
+    }
+
+    /* ═══════════════════════════════════════════════
+       HERO
+    ═══════════════════════════════════════════════ */
+    #home {
+      padding-top: 68px;
+      min-height: 100svh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      background: linear-gradient(135deg, var(--green-dark) 0%, #1a5c3a 50%, var(--green) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Decorative mandalas */
+    #home::before {
+      content: '';
+      position: absolute; top: -120px; right: -120px;
+      width: 600px; height: 600px;
+      border-radius: 50%;
+      border: 60px solid rgba(250,243,224,.06);
+      pointer-events: none;
+    }
+    #home::after {
+      content: '';
+      position: absolute; bottom: -80px; left: -80px;
+      width: 400px; height: 400px;
+      border-radius: 50%;
+      border: 40px solid rgba(193,68,14,.12);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      padding: 4rem 2rem 4rem 0;
+      z-index: 1;
+      animation: fadeUp .9s ease forwards;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      background: rgba(193,68,14,.18);
+      border: 1px solid rgba(193,68,14,.35);
+      color: #F9A87B;
+      padding: .4rem 1rem;
+      border-radius: 50px;
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      font-weight: 900;
+      color: var(--cream);
+      line-height: 1.08;
+      margin-bottom: .5rem;
+    }
+    .hero-title .accent { color: #F9A87B; display: block; font-style: italic; font-size: .7em; }
+
+    /* TAGLINE placeholder */
+    .hero-tagline {
+      font-size: 1.05rem;
+      color: rgba(250,243,224,.75);
+      margin: 1.2rem 0 2rem;
+      font-style: italic;
+      font-family: 'Noto Serif', serif;
+      border-left: 3px solid var(--terra);
+      padding-left: 1rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      background: var(--terra);
+      color: var(--white);
+      padding: .85rem 1.8rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: .95rem;
+      border: 2px solid var(--terra);
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+    .btn-primary:hover { background: var(--brown); border-color: var(--brown); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(193,68,14,.35); }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      background: transparent;
+      color: var(--cream);
+      padding: .85rem 1.8rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: .95rem;
+      border: 2px solid rgba(250,243,224,.4);
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+    .btn-outline:hover { border-color: var(--cream); background: rgba(250,243,224,.08); transform: translateY(-2px); }
+
+    .hero-image-side {
+      height: 100%;
+      min-height: 100svh;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-image-side img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      opacity: .55;
+      transition: opacity .5s;
+    }
+
+    .hero-image-side::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(to right, var(--green-dark) 0%, transparent 40%);
+    }
+
+    .hero-stats {
+      position: absolute;
+      bottom: 2.5rem; left: 0; right: 0;
+      display: flex;
+      justify-content: center;
+      gap: 2.5rem;
+      z-index: 2;
+      padding: 0 2rem;
+    }
+
+    .hero-stat {
+      text-align: center;
+      color: var(--cream);
+    }
+    .hero-stat strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      font-weight: 900;
+      color: #F9A87B;
+    }
+    .hero-stat span {
+      font-size: .75rem;
+      opacity: .75;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 900px) {
+      #home { grid-template-columns: 1fr; min-height: auto; padding-bottom: 3rem; }
+      .hero-content { padding: 4rem 0 2rem; }
+      .hero-image-side { display: none; }
+      .hero-stats { position: static; margin-top: 2rem; }
+    }
+
+    /* ═══════════════════════════════════════════════
+       ABOUT
+    ═══════════════════════════════════════════════ */
+    #about {
+      padding: 6rem 0;
+      background: var(--white);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .about-img-wrap {
+      position: relative;
+    }
+
+    .about-img-wrap img {
+      width: 100%;
+      height: 460px;
+      object-fit: cover;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .about-img-badge {
+      position: absolute;
+      bottom: -24px; right: -24px;
+      background: var(--terra);
+      color: var(--white);
+      width: 110px; height: 110px;
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      box-shadow: var(--shadow);
+      font-family: var(--font-display);
+      border: 4px solid var(--white);
+    }
+    .about-img-badge strong { font-size: 1.6rem; line-height: 1; }
+    .about-img-badge span  { font-size: .62rem; letter-spacing: .06em; text-transform: uppercase; opacity: .9; }
+
+    .about-text p {
+      color: var(--text-muted);
+      margin-bottom: 1.2rem;
+      font-size: .96rem;
+    }
+
+    .about-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem;
+      margin-top: 1.8rem;
+    }
+
+    .chip {
+      background: var(--cream);
+      border: 1px solid var(--cream-dark);
+      color: var(--green-dark);
+      padding: .4rem 1rem;
+      border-radius: 50px;
+      font-size: .8rem;
+      font-weight: 500;
+    }
+
+    @media (max-width: 768px) {
+      .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .about-img-badge { right: 12px; bottom: 12px; width: 88px; height: 88px; }
+      .about-img-badge strong { font-size: 1.3rem; }
+    }
+
+    /* ═══════════════════════════════════════════════
+       PRODUCTS
+    ═══════════════════════════════════════════════ */
+    #products {
+      padding: 6rem 0;
+      background: var(--cream);
+    }
+
+    .products-head { text-align: center; }
+
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      margin-bottom: 4rem;
+    }
+
+    .cat-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 2.2rem 1.4rem;
+      text-align: center;
+      box-shadow: var(--shadow);
+      transition: transform var(--transition), box-shadow var(--transition);
+      border-top: 4px solid transparent;
+      cursor: default;
+    }
+    .cat-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-top-color: var(--terra);
+    }
+
+    .cat-icon {
+      font-size: 2.8rem;
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .cat-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      color: var(--green-dark);
+      margin-bottom: .5rem;
+    }
+
+    .cat-card p {
+      font-size: .8rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 900px) { .cat-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 480px) { .cat-grid { grid-template-columns: 1fr 1fr; } }
+
+    /* ── Vegetables ── */
+    .veg-section {
+      background: var(--green-dark);
+      border-radius: var(--radius);
+      padding: 2.5rem;
+    }
+
+    .veg-section-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.8rem;
+      flex-wrap: wrap;
+    }
+
+    .veg-section-header h3 {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      color: var(--cream);
+    }
+
+    .veg-badge {
+      background: var(--terra);
+      color: var(--white);
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: .3rem .8rem;
+      border-radius: 50px;
+    }
+
+    .veg-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem;
+    }
+
+    .veg-tag {
+      background: rgba(250,243,224,.12);
+      color: var(--cream);
+      border: 1px solid rgba(250,243,224,.2);
+      padding: .45rem 1rem;
+      border-radius: 50px;
+      font-size: .82rem;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: .4rem;
+      transition: background var(--transition);
+    }
+    .veg-tag:hover { background: rgba(250,243,224,.22); }
+    .veg-tag::before { content: '🌿'; font-size: .8rem; }
+
+    .veg-note {
+      margin-top: 1.5rem;
+      font-size: .82rem;
+      color: rgba(250,243,224,.55);
+      font-style: italic;
+    }
+
+    /* ═══════════════════════════════════════════════
+       GALLERY
+    ═══════════════════════════════════════════════ */
+    #gallery {
+      padding: 6rem 0;
+      background: var(--white);
+    }
+
+    .gallery-head { text-align: center; }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 220px;
+      gap: 10px;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+      border-radius: var(--radius-sm);
+      position: relative;
+      cursor: pointer;
+    }
+
+    .gallery-item:nth-child(1),
+    .gallery-item:nth-child(7),
+    .gallery-item:nth-child(13) {
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+
+    .gallery-item img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transition: transform .5s ease;
+    }
+
+    .gallery-item:hover img { transform: scale(1.07); }
+
+    .gallery-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(27,67,50,.7) 0%, transparent 60%);
+      opacity: 0;
+      transition: opacity .3s;
+      display: flex;
+      align-items: flex-end;
+      padding: 1rem;
+    }
+    .gallery-item:hover .gallery-overlay { opacity: 1; }
+    .gallery-overlay span { color: var(--cream); font-size: .8rem; font-weight: 500; }
+
+    @media (max-width: 900px) {
+      .gallery-grid { grid-template-columns: repeat(3, 1fr); grid-auto-rows: 180px; }
+    }
+    @media (max-width: 600px) {
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 150px; }
+    }
+
+    /* ═══════════════════════════════════════════════
+       LIGHTBOX
+    ═══════════════════════════════════════════════ */
+    .lightbox {
+      display: none;
+      position: fixed; inset: 0;
+      z-index: 9999;
+      background: rgba(0,0,0,.92);
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 90vw;
+      max-height: 88vh;
+      object-fit: contain;
+      border-radius: var(--radius-sm);
+      box-shadow: 0 0 80px rgba(0,0,0,.6);
+    }
+    .lightbox-close {
+      position: absolute; top: 1.2rem; right: 1.5rem;
+      font-size: 2rem;
+      color: var(--cream);
+      cursor: pointer;
+      line-height: 1;
+      background: rgba(255,255,255,.1);
+      border: none;
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      transition: background var(--transition);
+    }
+    .lightbox-close:hover { background: var(--terra); }
+    .lightbox-prev,
+    .lightbox-next {
+      position: absolute; top: 50%; transform: translateY(-50%);
+      font-size: 1.8rem;
+      color: var(--cream);
+      background: rgba(255,255,255,.1);
+      border: none;
+      width: 48px; height: 48px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer;
+      transition: background var(--transition);
+    }
+    .lightbox-prev { left: 1rem; }
+    .lightbox-next { right: 1rem; }
+    .lightbox-prev:hover, .lightbox-next:hover { background: var(--terra); }
+
+    /* ═══════════════════════════════════════════════
+       CONTACT
+    ═══════════════════════════════════════════════ */
+    #contact {
+      padding: 6rem 0;
+      background: var(--cream);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    .contact-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 2.2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      color: var(--green-dark);
+      margin-bottom: 1.5rem;
+      padding-bottom: .8rem;
+      border-bottom: 2px solid var(--cream-dark);
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 1.3rem;
+    }
+
+    .contact-icon {
+      background: var(--cream);
+      border: 1px solid var(--cream-dark);
+      color: var(--terra);
+      width: 42px; height: 42px;
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .contact-item-text strong {
+      display: block;
+      font-size: .8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: var(--text-muted);
+      margin-bottom: .2rem;
+    }
+    .contact-item-text span,
+    .contact-item-text a {
+      font-size: .96rem;
+      color: var(--text);
+    }
+    .contact-item-text a:hover { color: var(--terra); }
+
+    /* Hours table */
+    .hours-table { width: 100%; border-collapse: collapse; }
+    .hours-table tr { border-bottom: 1px solid var(--cream-dark); }
+    .hours-table tr:last-child { border-bottom: none; }
+    .hours-table td {
+      padding: .6rem 0;
+      font-size: .9rem;
+      color: var(--text);
+    }
+    .hours-table td:last-child { text-align: right; color: var(--green); font-weight: 500; }
+
+    .today-row td { color: var(--terra) !important; font-weight: 600; }
+    .today-row td:last-child { color: var(--terra) !important; }
+
+    /* Map placeholder */
+    .map-placeholder {
+      width: 100%;
+      height: 260px;
+      background: var(--cream-dark);
+      border-radius: var(--radius-sm);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: .7rem;
+      color: var(--text-muted);
+      font-size: .88rem;
+      border: 2px dashed var(--cream-dark);
+      margin-top: 1.5rem;
+    }
+    .map-placeholder .map-icon { font-size: 2.5rem; }
+
+    /* WhatsApp card */
+    .wa-card {
+      background: linear-gradient(135deg, #25D366, #1da851);
+      border-radius: var(--radius);
+      padding: 2rem;
+      text-align: center;
+      box-shadow: 0 8px 32px rgba(37,211,102,.25);
+    }
+    .wa-card .wa-icon { font-size: 2.8rem; margin-bottom: .8rem; display: block; }
+    .wa-card h3 { font-family: var(--font-display); font-size: 1.3rem; color: var(--white); margin-bottom: .5rem; }
+    .wa-card p { color: rgba(255,255,255,.85); font-size: .88rem; margin-bottom: 1.5rem; }
+    .wa-card a.btn-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      background: var(--white);
+      color: #1da851;
+      padding: .8rem 1.8rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: .95rem;
+      transition: all var(--transition);
+    }
+    .wa-card a.btn-wa:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(255,255,255,.3); }
+
+    @media (max-width: 768px) {
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ═══════════════════════════════════════════════
+       FOOTER
+    ═══════════════════════════════════════════════ */
+    footer {
+      background: var(--green-dark);
+      color: rgba(250,243,224,.75);
+      padding: 3.5rem 0 1.5rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 2.5rem;
+      padding-bottom: 2.5rem;
+      border-bottom: 1px solid rgba(250,243,224,.12);
+    }
+
+    .footer-brand strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      color: var(--cream);
+      margin-bottom: .6rem;
+    }
+
+    .footer-brand p { font-size: .85rem; line-height: 1.7; }
+
+    .footer-col h4 {
+      font-size: .8rem;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: #F9A87B;
+      margin-bottom: 1.2rem;
+    }
+
+    .footer-col ul li { margin-bottom: .6rem; }
+    .footer-col ul li a {
+      font-size: .85rem;
+      transition: color var(--transition);
+    }
+    .footer-col ul li a:hover { color: var(--cream); }
+
+    .footer-hours-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: .82rem;
+      margin-bottom: .5rem;
+      gap: 1rem;
+    }
+    .footer-hours-row span:last-child { color: var(--green-light); }
+
+    .footer-bottom {
+      padding-top: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: .78rem;
+    }
+
+    .footer-bottom a { color: #F9A87B; }
+
+    /* SOCIAL placeholder comment preserved in footer */
+    /* <!-- SOCIAL --> Social links will go here once provided */
+
+    @media (max-width: 768px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .footer-grid .footer-brand { grid-column: 1 / -1; }
+    }
+    @media (max-width: 480px) {
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ═══════════════════════════════════════════════
+       FLOATING WHATSAPP BUTTON
+    ═══════════════════════════════════════════════ */
+    .fab-wa {
+      position: fixed;
+      bottom: 1.8rem;
+      right: 1.8rem;
+      z-index: 998;
+      background: #25D366;
+      color: var(--white);
+      width: 60px; height: 60px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.7rem;
+      box-shadow: 0 6px 24px rgba(37,211,102,.45);
+      transition: transform var(--transition), box-shadow var(--transition);
+      text-decoration: none;
+    }
+    .fab-wa:hover { transform: scale(1.1) translateY(-3px); box-shadow: 0 10px 32px rgba(37,211,102,.55); }
+    .fab-wa::after {
+      content: 'Chat with us';
+      position: absolute;
+      right: 70px;
+      background: var(--green-dark);
+      color: var(--cream);
+      font-size: .78rem;
+      font-weight: 500;
+      padding: .4rem .8rem;
+      border-radius: 6px;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity var(--transition);
+    }
+    .fab-wa:hover::after { opacity: 1; }
+
+    /* ═══════════════════════════════════════════════
+       SCROLL TO TOP
+    ═══════════════════════════════════════════════ */
+    .scroll-top {
+      position: fixed;
+      bottom: 1.8rem;
+      left: 1.8rem;
+      z-index: 998;
+      background: var(--terra);
+      color: var(--white);
+      width: 46px; height: 46px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transition: all var(--transition);
+      border: none;
+    }
+    .scroll-top.visible { opacity: 1; pointer-events: auto; }
+    .scroll-top:hover { background: var(--brown); transform: translateY(-2px); }
+
+    /* ═══════════════════════════════════════════════
+       UTILITIES
+    ═══════════════════════════════════════════════ */
+    .text-center { text-align: center; }
+
+    /* Fade-in on scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    /* divider ornament */
+    .ornament {
+      text-align: center;
+      margin: 2rem 0 2.5rem;
+      color: var(--terra);
+      font-size: 1.4rem;
+      letter-spacing: .5rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ═══════════════════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════════════════ -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" aria-label="New India Gate Spice & Grocery home">
+        <!-- Logo URL provided — replace with hosted image if ImgBB link breaks -->
+        <img src="https://i.ibb.co/svxDnZbm/logo.jpg" alt="New India Gate Spice & Grocery logo" onerror="this.style.display='none'" />
+        <div class="nav-logo-text">
+          <strong>New India Gate</strong>
+          <span>Spice &amp; Grocery</span>
+        </div>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://wa.me/27640474892" target="_blank" rel="noopener" class="nav-cta">💬 WhatsApp</a></li>
+      </ul>
+      <button class="burger" id="burgerBtn" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="mobileNav" role="list">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#products">Products</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+      <a href="https://wa.me/27640474892" target="_blank" rel="noopener" style="color:var(--terra);font-weight:600;">💬 WhatsApp Us</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════════ -->
+<section id="home" aria-label="Hero banner">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">🌶️ &nbsp; Ferndale, Randburg</div>
+      <h1 class="hero-title">
+        New India Gate
+        <span class="accent">Spice &amp; Grocery</span>
+      </h1>
+      <!-- TAGLINE — Replace the placeholder text below with your actual store tagline -->
+      <p class="hero-tagline">Your authentic taste of India, right here in Randburg — fresh, flavourful &amp; always in stock.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/27640474892" target="_blank" rel="noopener" class="btn-primary">
+          💬 WhatsApp Us
+        </a>
+        <a href="#products" class="btn-outline">
+          🛒 Browse Products
+        </a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <strong>4</strong>
+        <span>Categories</span>
+      </div>
+      <div class="hero-stat">
+        <strong>26+</strong>
+        <span>Fresh Vegetables</span>
+      </div>
+      <div class="hero-stat">
+        <strong>6</strong>
+        <span>Days a Week</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-image-side">
+    <img src="https://i.ibb.co/TMZ2tHy1/store.jpg" alt="New India Gate Spice and Grocery store" loading="eager" />
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     ABOUT
+═══════════════════════════════════════════════ -->
+<section id="about" aria-labelledby="about-title">
+  <div class="container">
+    <div class="about-grid reveal">
+      <div class="about-img-wrap">
+        <img src="https://i.ibb.co/HmgTgkj/store2.jpg" alt="Inside New India Gate Spice and Grocery" loading="lazy" />
+        <div class="about-img-badge">
+          <strong>No.1</strong>
+          <span>Indian Store<br>in Randburg</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title" id="about-title">Bringing <span>India's Finest</span> to Your Kitchen</h2>
+        <!-- ABOUT STORY — Replace this paragraph with your own story, background, and values -->
+        <p>Welcome to New India Gate Spice &amp; Grocery — Ferndale's home for authentic Indian groceries, hand-selected spices, fresh vegetables, and traditional cosmetics. We are passionate about bringing the vibrant flavours and aromas of India directly to your table, right here in Randburg.</p>
+        <p>Whether you are searching for hard-to-find curry leaves, freshly stocked green mangoes, premium masala blends, or quality Indian cosmetics, you will find it all under one roof. Our shelves are restocked regularly so that you always have access to the freshest produce and genuine brands you trust.</p>
+        <p>We take pride in our warm, community-first service — come in, say hello, and let us help you find exactly what you need.</p>
+        <div class="about-chips">
+          <span class="chip">🥬 Fresh Vegetables Daily</span>
+          <span class="chip">🌶️ Authentic Spices</span>
+          <span class="chip">🧴 Indian Cosmetics</span>
+          <span class="chip">🛒 Full Grocery Range</span>
+          <span class="chip">💬 Friendly Service</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     PRODUCTS
+═══════════════════════════════════════════════ -->
+<section id="products" class="tex" aria-labelledby="products-title">
+  <div class="container">
+    <div class="products-head reveal">
+      <span class="section-label">What We Stock</span>
+      <h2 class="section-title" id="products-title">Our <span>Product</span> Categories</h2>
+      <p class="section-intro center">From pantry staples to fresh produce — everything you need for authentic Indian cooking and beyond.</p>
+    </div>
+
+    <div class="cat-grid reveal">
+      <div class="cat-card">
+        <span class="cat-icon">🛒</span>
+        <h3>Indian Groceries</h3>
+        <p>Dal, rice, flour, pickles, chutneys, beverages, snacks &amp; everything in between. Full range in store — ask us about availability.</p>
+      </div>
+      <div class="cat-card">
+        <span class="cat-icon">🌶️</span>
+        <h3>Indian Spices</h3>
+        <p>Turmeric, cumin, coriander, masalas &amp; specialty blends. Full range in store — ask us about availability.</p>
+      </div>
+      <div class="cat-card">
+        <span class="cat-icon">🧴</span>
+        <h3>Indian Cosmetics</h3>
+        <p>Authentic hair oils, skin creams, herbal products &amp; trusted Indian beauty brands. Full range in store — ask us about availability.</p>
+      </div>
+      <div class="cat-card">
+        <span class="cat-icon">🥦</span>
+        <h3>Fresh Vegetables</h3>
+        <p>Freshly sourced seasonal Indian vegetables — see what's in stock below or WhatsApp us to check today's availability.</p>
+      </div>
+    </div>
+
+    <!-- Fresh Vegetables -->
+    <div class="veg-section reveal">
+      <div class="veg-section-header">
+        <h3>🥬 Fresh Vegetables Currently In Stock</h3>
+        <span class="veg-badge">Updated Regularly</span>
+      </div>
+      <div class="veg-grid">
+        <span class="veg-tag">Green Chilli</span>
+        <span class="veg-tag">Coconut</span>
+        <span class="veg-tag">Tomato</span>
+        <span class="veg-tag">Red Onion</span>
+        <span class="veg-tag">White Onion</span>
+        <span class="veg-tag">Ginger</span>
+        <span class="veg-tag">Garlic</span>
+        <span class="veg-tag">Potato</span>
+        <span class="veg-tag">Curry Leaves</span>
+        <span class="veg-tag">Long Brinjal</span>
+        <span class="veg-tag">Green Banana</span>
+        <span class="veg-tag">Karella</span>
+        <span class="veg-tag">Luffa</span>
+        <span class="veg-tag">Green Papaya</span>
+        <span class="veg-tag">Radish</span>
+        <span class="veg-tag">Baby Spinach</span>
+        <span class="veg-tag">Long Beans</span>
+        <span class="veg-tag">Dhania</span>
+        <span class="veg-tag">Methi</span>
+        <span class="veg-tag">Mint</span>
+        <span class="veg-tag">Moringa Leaf</span>
+        <span class="veg-tag">Lemon</span>
+        <span class="veg-tag">Fry Chili</span>
+        <span class="veg-tag">Amla</span>
+        <span class="veg-tag">Sambar Onion</span>
+        <span class="veg-tag">India Green Mango</span>
+      </div>
+      <p class="veg-note">* Stock varies — WhatsApp us on <a href="https://wa.me/27640474892" style="color:rgba(250,243,224,.75);text-decoration:underline;">064 047 4892</a> to confirm today's availability.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     GALLERY
+═══════════════════════════════════════════════ -->
+<section id="gallery" aria-labelledby="gallery-title">
+  <div class="container">
+    <div class="gallery-head reveal">
+      <span class="section-label">Photo Gallery</span>
+      <h2 class="section-title" id="gallery-title">A Look Inside <span>Our Store</span></h2>
+      <p class="section-intro center">Browse our shelves, fresh produce, and vibrant range of products.</p>
+    </div>
+
+    <div class="gallery-grid reveal" id="galleryGrid">
+      <div class="gallery-item" data-index="0">
+        <img src="https://i.ibb.co/TMZ2tHy1/g1.jpg" alt="New India Gate store photo 1" loading="lazy" />
+        <div class="gallery-overlay"><span>Our Store</span></div>
+      </div>
+      <div class="gallery-item" data-index="1">
+        <img src="https://i.ibb.co/HmgTgkj/g2.jpg" alt="New India Gate store photo 2" loading="lazy" />
+        <div class="gallery-overlay"><span>Fresh Produce</span></div>
+      </div>
+      <div class="gallery-item" data-index="2">
+        <img src="https://i.ibb.co/rfzf1VzW/g3.jpg" alt="New India Gate store photo 3" loading="lazy" />
+        <div class="gallery-overlay"><span>Spices &amp; Groceries</span></div>
+      </div>
+      <div class="gallery-item" data-index="3">
+        <img src="https://i.ibb.co/pv76rSbh/g4.jpg" alt="New India Gate store photo 4" loading="lazy" />
+        <div class="gallery-overlay"><span>Our Products</span></div>
+      </div>
+      <div class="gallery-item" data-index="4">
+        <img src="https://i.ibb.co/yn7zZVzv/g5.jpg" alt="New India Gate store photo 5" loading="lazy" />
+        <div class="gallery-overlay"><span>Indian Cosmetics</span></div>
+      </div>
+      <div class="gallery-item" data-index="5">
+        <img src="https://i.ibb.co/JwpT3MZH/g6.jpg" alt="New India Gate store photo 6" loading="lazy" />
+        <div class="gallery-overlay"><span>Fresh Vegetables</span></div>
+      </div>
+      <div class="gallery-item" data-index="6">
+        <img src="https://i.ibb.co/8n4thMQM/g7.jpg" alt="New India Gate store photo 7" loading="lazy" />
+        <div class="gallery-overlay"><span>Store Interior</span></div>
+      </div>
+      <div class="gallery-item" data-index="7">
+        <img src="https://i.ibb.co/399dC1Zd/g8.jpg" alt="New India Gate store photo 8" loading="lazy" />
+        <div class="gallery-overlay"><span>Our Range</span></div>
+      </div>
+      <div class="gallery-item" data-index="8">
+        <img src="https://i.ibb.co/MDNCdR84/g9.jpg" alt="New India Gate store photo 9" loading="lazy" />
+        <div class="gallery-overlay"><span>Spice Selection</span></div>
+      </div>
+      <div class="gallery-item" data-index="9">
+        <img src="https://i.ibb.co/pvG29sfJ/g10.jpg" alt="New India Gate store photo 10" loading="lazy" />
+        <div class="gallery-overlay"><span>Grocery Aisles</span></div>
+      </div>
+      <div class="gallery-item" data-index="10">
+        <img src="https://i.ibb.co/N6YkzF01/g11.jpg" alt="New India Gate store photo 11" loading="lazy" />
+        <div class="gallery-overlay"><span>Fresh Arrivals</span></div>
+      </div>
+      <div class="gallery-item" data-index="11">
+        <img src="https://i.ibb.co/S7mmFFBG/g12.jpg" alt="New India Gate store photo 12" loading="lazy" />
+        <div class="gallery-overlay"><span>Our Products</span></div>
+      </div>
+      <div class="gallery-item" data-index="12">
+        <img src="https://i.ibb.co/1Y08w6dR/g13.jpg" alt="New India Gate store photo 13" loading="lazy" />
+        <div class="gallery-overlay"><span>Store View</span></div>
+      </div>
+      <div class="gallery-item" data-index="13">
+        <img src="https://i.ibb.co/2YFBbYHB/g14.jpg" alt="New India Gate store photo 14" loading="lazy" />
+        <div class="gallery-overlay"><span>Special Items</span></div>
+      </div>
+      <div class="gallery-item" data-index="14">
+        <img src="https://i.ibb.co/tMzxbQBd/g15.jpg" alt="New India Gate store photo 15" loading="lazy" />
+        <div class="gallery-overlay"><span>Seasonal Produce</span></div>
+      </div>
+      <div class="gallery-item" data-index="15">
+        <img src="https://i.ibb.co/Dgs5cTsT/g16.jpg" alt="New India Gate store photo 16" loading="lazy" />
+        <div class="gallery-overlay"><span>Indian Brands</span></div>
+      </div>
+      <div class="gallery-item" data-index="16">
+        <img src="https://i.ibb.co/395VzWZw/g17.jpg" alt="New India Gate store photo 17" loading="lazy" />
+        <div class="gallery-overlay"><span>Fresh Vegetables</span></div>
+      </div>
+      <div class="gallery-item" data-index="17">
+        <img src="https://i.ibb.co/VYVMjbqt/g18.jpg" alt="New India Gate store photo 18" loading="lazy" />
+        <div class="gallery-overlay"><span>Store Ambiance</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox">
+  <button class="lightbox-close" id="lbClose" aria-label="Close lightbox">✕</button>
+  <button class="lightbox-prev" id="lbPrev" aria-label="Previous image">&#8592;</button>
+  <img id="lbImg" src="" alt="Gallery image" />
+  <button class="lightbox-next" id="lbNext" aria-label="Next image">&#8594;</button>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     CONTACT
+═══════════════════════════════════════════════ -->
+<section id="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Get In Touch</span>
+      <h2 class="section-title" id="contact-title">Visit or <span>Contact Us</span></h2>
+      <p class="section-intro center">We are open 7 days a week. Pop in or send us a WhatsApp and we'll get back to you as soon as possible.</p>
+    </div>
+
+    <div class="contact-grid reveal">
+      <!-- Left column: info + map -->
+      <div>
+        <div class="contact-card" style="margin-bottom:1.5rem;">
+          <h3>📍 Store Information</h3>
+
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-item-text">
+              <strong>Address</strong>
+              <span>Shop No 4, The Club House Centre,<br>20 Malibongwe Road, Ferndale, Randburg</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-item-text">
+              <strong>Phone / WhatsApp</strong>
+              <a href="tel:+27640474892">064 047 4892</a>
+            </div>
+          </div>
+
+          <!-- EMAIL placeholder -->
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div class="contact-item-text">
+              <strong>Email</strong>
+              <!-- EMAIL — Replace the span below with an <a href="mailto:youremail@example.com"> tag -->
+              <span style="color:var(--text-muted);font-style:italic;">Email coming soon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- GOOGLE MAPS EMBED -->
+        <!-- Replace the placeholder div below with a real Google Maps <iframe> embed code.
+             Steps: 1. Go to maps.google.com  2. Search "Shop No 4, The Club House Centre, 20 Malibongwe Road, Ferndale, Randburg"
+                    3. Click Share → Embed a map → Copy the <iframe> code
+                    4. Paste it here replacing the div below. Set width="100%" height="260" style="border:0;border-radius:12px;" -->
+        <div class="map-placeholder">
+          <span class="map-icon">🗺️</span>
+          <strong>Google Maps Embed</strong>
+          <span>Replace this block with your Google Maps &lt;iframe&gt; code</span>
+          <a href="https://maps.google.com/?q=Shop+No+4+The+Club+House+Centre+20+Malibongwe+Road+Ferndale+Randburg" target="_blank" rel="noopener" style="color:var(--terra);font-weight:600;font-size:.85rem;">Open in Google Maps ↗</a>
+        </div>
+      </div>
+
+      <!-- Right column: hours + WA -->
+      <div>
+        <div class="contact-card" style="margin-bottom:1.5rem;">
+          <h3>🕐 Trading Hours</h3>
+          <table class="hours-table">
+            <tbody>
+              <tr id="row-mon"><td>Monday</td><td>9:00 am – 7:00 pm</td></tr>
+              <tr id="row-tue"><td>Tuesday</td><td>9:00 am – 7:00 pm</td></tr>
+              <tr id="row-wed"><td>Wednesday</td><td>9:00 am – 7:00 pm</td></tr>
+              <tr id="row-thu"><td>Thursday</td><td>9:00 am – 7:00 pm</td></tr>
+              <tr id="row-fri"><td>Friday</td><td>9:00 am – 7:00 pm</td></tr>
+              <tr id="row-sat"><td>Saturday</td><td>9:00 am – 7:00 pm</td></tr>
+              <tr id="row-sun"><td>Sunday</td><td>9:00 am – 3:00 pm</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="wa-card">
+          <span class="wa-icon">💬</span>
+          <h3>Chat on WhatsApp</h3>
+          <p>Ask about stock, prices, or anything you need. We respond quickly!</p>
+          <a href="https://wa.me/27640474892" target="_blank" rel="noopener" class="btn-wa">
+            💬 Start a Chat
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════ -->
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <strong>New India Gate Spice &amp; Grocery</strong>
+        <p>Your trusted destination for authentic Indian groceries, spices, cosmetics, and fresh vegetables in Ferndale, Randburg. Serving the community with quality and care.</p>
+        <!-- SOCIAL — Add social media icon links here once profiles are set up -->
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Trading Hours</h4>
+        <div class="footer-hours-row"><span>Mon – Sat</span><span>9am – 7pm</span></div>
+        <div class="footer-hours-row"><span>Sunday</span><span>9am – 3pm</span></div>
+        <div style="margin-top:1.2rem;">
+          <a href="https://wa.me/27640474892" target="_blank" rel="noopener" style="color:#25D366;font-weight:600;font-size:.9rem;">💬 064 047 4892</a>
+        </div>
+        <div style="margin-top:.5rem;font-size:.82rem;color:rgba(250,243,224,.5);">
+          Shop No 4, The Club House Centre,<br>20 Malibongwe Road, Ferndale
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> New India Gate Spice &amp; Grocery. All rights reserved.</span>
+      <span>Made with ❤️ for the Indian community in Randburg</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp FAB -->
+<a href="https://wa.me/27640474892" target="_blank" rel="noopener" class="fab-wa" aria-label="Chat with us on WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+  </svg>
+</a>
+
+<!-- Scroll to top -->
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+<!-- ═══════════════════════════════════════════════
+     JAVASCRIPT
+═══════════════════════════════════════════════ -->
+<script>
+(function () {
+  'use strict';
+
+  /* ── Year ── */
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* ── Highlight today's trading hours row ── */
+  const dayMap = ['sun','mon','tue','wed','thu','fri','sat'];
+  const today = dayMap[new Date().getDay()];
+  const todayRow = document.getElementById('row-' + today);
+  if (todayRow) todayRow.classList.add('today-row');
+
+  /* ── Navbar scroll shadow & active link ── */
+  const navbar = document.getElementById('navbar');
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+
+  function onScroll() {
+    if (window.scrollY > 40) {
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+    }
+
+    /* Active nav link */
+    let current = '';
+    sections.forEach(sec => {
+      const top = sec.offsetTop - 100;
+      if (window.scrollY >= top) current = sec.id;
+    });
+    navLinks.forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+
+    /* Scroll-to-top button */
+    const st = document.getElementById('scrollTop');
+    st.classList.toggle('visible', window.scrollY > 400);
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  document.getElementById('scrollTop').addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ── Burger / mobile nav ── */
+  const burger = document.getElementById('burgerBtn');
+  const mobileNav = document.getElementById('mobileNav');
+
+  burger.addEventListener('click', () => {
+    const open = mobileNav.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+  });
+
+  mobileNav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      mobileNav.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* ── Scroll reveal ── */
+  const reveals = document.querySelectorAll('.reveal');
+  const revealObs = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+        revealObs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(el => revealObs.observe(el));
+
+  /* ── Gallery lightbox ── */
+  const galleryItems = document.querySelectorAll('.gallery-item');
+  const lightbox  = document.getElementById('lightbox');
+  const lbImg     = document.getElementById('lbImg');
+  const lbClose   = document.getElementById('lbClose');
+  const lbPrev    = document.getElementById('lbPrev');
+  const lbNext    = document.getElementById('lbNext');
+  let current = 0;
+
+  const images = Array.from(galleryItems).map(item => ({
+    src: item.querySelector('img').src,
+    alt: item.querySelector('img').alt
+  }));
+
+  function openLightbox(index) {
+    current = index;
+    lbImg.src = images[current].src;
+    lbImg.alt = images[current].alt;
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+    lbImg.src = '';
+  }
+
+  function navigate(dir) {
+    current = (current + dir + images.length) % images.length;
+    lbImg.src = images[current].src;
+    lbImg.alt = images[current].alt;
+  }
+
+  galleryItems.forEach((item, i) => {
+    item.addEventListener('click', () => openLightbox(i));
+    item.addEventListener('keydown', e => { if (e.key === 'Enter') openLightbox(i); });
+    item.setAttribute('tabindex', '0');
+    item.setAttribute('role', 'button');
+    item.setAttribute('aria-label', 'Open gallery image ' + (i + 1));
+  });
+
+  lbClose.addEventListener('click', closeLightbox);
+  lbPrev.addEventListener('click', () => navigate(-1));
+  lbNext.addEventListener('click', () => navigate(1));
+
+  lightbox.addEventListener('click', e => {
+    if (e.target === lightbox) closeLightbox();
+  });
+
+  document.addEventListener('keydown', e => {
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') navigate(-1);
+    if (e.key === 'ArrowRight') navigate(1);
+  });
+
+  /* ── Smooth scroll for anchor links ── */
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        const offset = target.getBoundingClientRect().top + window.scrollY - 72;
+        window.scrollTo({ top: offset, behavior: 'smooth' });
+      }
+    });
+  });
+
+})();
+</script>
+
+</body>
+</html>
